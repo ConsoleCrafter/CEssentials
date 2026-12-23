@@ -1,0 +1,114 @@
+CEssentials - permissions
+=====================
+
+General
+ce.reload                 /cessentials reload
+
+Gamemode / Teleport
+ce.gamemode.use           /gamemode, /gm, /gmc, /gma, /gms, /gmsp
+ce.gamemode.other         change the gamemode of others
+ce.teleport.use           /tp, /tpo
+ce.teleport.other         /tphere, /tp <player> <target>, /tppos <x> <y> <z> <player>
+ce.tppos.use              /tppos
+ce.spawn.use              /spawn
+ce.spawn.set              /setspawn
+ce.back.use               /back
+ce.tptoggle.use           /tptoggle
+ce.tpall.use              /tpall
+ce.tpa.use                /tpa
+ce.tpahere.use            /tpahere
+
+Homes / Warps
+ce.home.use               /home, /sethome, /delhome, /homes
+ce.sethome.<n>            number of homes, e.g. ce.sethome.3
+ce.sethome.unlimited      unlimited homes
+ce.warp.use               /warp
+ce.warp.manage            /setwarp, /delwarp
+ce.hologram.use           /hologram, /holo
+
+Players / Items
+ce.give.use               /i
+ce.give.other             give items to others
+ce.heal.use               /heal
+ce.heal.other             heal others
+ce.feed.use               /feed
+ce.feed.other             feed others
+ce.fly.use                /fly
+ce.fly.other              toggle flight of others
+ce.god.use                /god
+ce.speed.use              /speed
+ce.vanish.use             /vanish, /vanish list
+ce.vanish.see             see vanished players
+ce.nick.use               /nick
+ce.nick.other             /nick <player> <name>
+ce.nick.color             & codes in nicknames
+ce.repair.use             /repair
+ce.skull.use              /skull
+ce.rename.use             /rename
+ce.clear.use              /clear
+ce.clear.other            clear the inventory of others
+ce.hat.use                /hat
+ce.enchant.use            /enchant
+ce.enchant.unsafe         levels above the vanilla maximum
+ce.sit.use                /sit
+ce.lay.use                /lay
+ce.craft.use              /craft
+ce.workbench.use          /workbench, /wb
+ce.recipe.use             /recipe
+
+Chat / Time / Weather
+ce.chatclear.use          /chatclear
+ce.colorcodes.use         & codes in chat
+ce.rgbcodes.use           &#rrggbb in chat
+ce.chatfilter.bypass      bypass the chat filter
+ce.signs.color            colors on signs
+ce.time.use               /day, /night
+ce.weather.use            /sun, /rain, /thunder
+
+Moderation
+ce.kick.use               /kick
+ce.ban.use                /ban, /tempban, /unban, /banlist
+ce.mute.use               /mute, /tempmute, /unmute
+ce.warn.use               /warn, /warnings, /clearwarn
+ce.freeze.use             /freeze
+ce.sudo.use               /sudo
+ce.socialspy.use          /socialspy
+ce.broadcast.use          /broadcast
+ce.history.use            /history
+ce.jail.use               /jail <player>, /unjail, /jail list
+ce.jail.manage            /jail pos1|pos2|set|del, /deljail
+ce.jail.bypass            leave jail, use commands, read jail chat
+ce.clientdetector.use     see the client of joining players
+ce.sb.use                 /sb
+
+Reports / Maintenance / Performance
+ce.report.use             /report
+ce.report.notify          receive reports, cannot be reported
+ce.reports.use            /reports
+ce.reports.tp             /reports tp <id>
+ce.maintenance.use        /maintenance <on|off>
+ce.maintenance.bypass     join during maintenance
+ce.tps.use                /tps
+ce.lagg.use               /lagg
+ce.lagg.clear             /lagg clear and /lagg killmobs
+
+Info / Economy
+ce.money.other            /money <player>
+ce.eco.use                /eco give|take|set
+ce.baltop.use             /baltop
+ce.seen.use               /seen
+ce.seen.ip                see the IP in /seen
+ce.seen.punish            see warns, mute, ban and jail in /seen
+ce.playtime.use           /playtime
+ce.playtime.other         /playtime <player>
+ce.coords.use             /coords
+ce.coords.other           /coords <player>
+ce.ping.use               /ping
+ce.ping.other             /ping <player>
+ce.ignore.use             /ignore
+ce.msgtoggle.use          /msgtoggle
+ce.sign.use               /sign
+
+Bypass costs (economy.costs)
+ce.<feature>.bypass       sethome, home, back, tppos, god, speed, nick, repair,
+                          skull, rename, craft, workbench, recipe, sign

@@ -1,0 +1,230 @@
+# CEssentials | by mhf_jukebox
+
+# these placeholders work everywhere
+# [player] [displayname] [world] [online] [max] [ping] [health]
+# [food] [level] [tps] [time] [date] [server]
+# online, max and ping can be changed in the placeholders block below
+#
+# PlaceholderAPI placeholders work too
+
+server-name: "&c&lYourServer"
+
+aliases:
+  - ces
+  - essentials
+  - betteressentials
+
+tablist:
+  enabled: false
+  update-interval: 20
+  roles: owner,admin,mod,sup,default # only works with luckperms
+  player-format: "[prefix][player]" # [prefix] comes from luckperms
+  header:
+    - ""
+    - "&c&lYourServer"
+    - "&7Welcome &f[player]"
+    - ""
+  footer:
+    - ""
+    - "&8▪ &7Online &8&l» &f[online]&8/&f[max]"
+    - "&8▪ &7Ping &8&l» &f[ping]"
+    - ""
+
+scoreboard:
+  enabled: false
+  update-interval: 20
+  title: "&c&lYourServer"
+  lines:
+    - ""
+    - "&8▪ &7Players"
+    - "&f[player]"
+    - ""
+    - "&8▪ &7Online"
+    - "&f[online]&8/&f[max]"
+    - ""
+    - "&8▪ &7Ping"
+    - "&f[ping]"
+    - ""
+    - "&8▪ &7World"
+    - "&f[world]"
+    - ""
+
+chat:
+  enabled: false
+  format: "{prefix}{name}&r: {message}"
+  group-formats:
+  #  admin: "&c[Admin] {prefix}{name}&r: {message}"
+  filter:
+    cooldown: 0
+    caps: true
+    caps-percent: 60
+    symbols: true
+    spam: true
+    spam-seconds: 5
+    swear: true
+    ad: true
+    words:
+      - "arschloch"
+      - "arsch"
+      - "wichser"
+      - "wichse"
+      - "hurensohn"
+      - "hure"
+      - "nutte"
+      - "schlampe"
+      - "fotze"
+      - "ficker"
+      - "fick"
+      - "ficken"
+      - "gefickt"
+      - "spast"
+      - "spasti"
+      - "missgeburt"
+      - "penner"
+      - "bastard"
+      - "bitch"
+      - "fuck"
+      - "fucking"
+      - "fucked"
+      - "shit"
+      - "asshole"
+      - "dickhead"
+      - "cunt"
+      - "whore"
+      - "slut"
+      - "retard"
+      - "puta"
+      - "putain"
+      - "merde"
+      - "cazzo"
+      - "stronzo"
+      - "kurwa"
+      - "cholera"
+      - "kut"
+      - "sik"
+      - "oros"
+      - "amk"
+      - "aq"
+      - "siktir"
+
+placeholders:
+  online: "&f{value}"
+  max: "&f{value}"
+  ping: "&f{value}ms"
+  money: "&a{value}"
+
+homes:
+  default: 1
+
+economy:
+  enabled: false
+  format: "{value}€"
+  start-balance: 100
+  baltop-size: 10
+  costs:
+    sethome: 0
+    home: 0
+    back: 0
+    tppos: 0
+    god: 0
+    speed: 0
+    nick: 0
+    repair: 0
+    skull: 0
+    rename: 0
+    craft: 0
+    workbench: 0
+    recipe: 0
+    hat: 0
+    enchant: 0
+    coords: 0
+    ping: 0
+    sign: 0
+
+moderation:
+  warn-enabled: false
+  client-detector: true
+  # use ids.yml, then /ban <name> <info> <id> and /tempban is gone
+  ids: false
+
+signs:
+  color: true
+
+reports:
+  enabled: true
+  # seconds between two reports per player
+  cooldown: 60
+  reasons:
+    - Hacking
+    - Fly
+    - KillAura
+    - AntiKnockback
+    - Spamming
+    - Insults
+    - Teaming
+
+# discord webhooks, reports and blocklog have separate urls on purpose
+webhooks:
+  reports:
+    enabled: false
+    url: ""
+    username: "Reports"
+  blocklog:
+    enabled: false
+    url: ""
+    username: "BlockLog"
+    creative: false # (when you are in creative?!?)
+    worlds: [] # empty = all worlds
+    events:
+      break: true
+      place: true
+      sign: true
+
+sign:
+  lore:
+    - "&7Signed by &a{player}"
+    - "&7on &a{date}"
+    - "&m&7---------------------"
+
+maintenance:
+  active: false # if true = staff must be on the whitelist
+  whitelist: false
+  motd:
+    - "&2&lCEssentials &8&l➜ &7Maintenance"
+    - "&7We are back in a moment"
+  kick: [] # if empty = the one from messages.yml!!!
+
+lagmanager:
+  enabled: false
+  interval: 460
+  warn-1: 60
+  warn-2: 20
+  passive-limit: 300
+  lava-cleanup: true
+
+motd:
+  enabled: false
+  lines:
+    - "&2&lCEssentials &8&l➜ &7Welcome"
+    - "&7Server &8▪ &f[server]"
+
+join:
+  motd:
+    enabled: true
+    delay: 40
+    lines:
+      - ""
+      - "          &8&m--&7&m--&a&m--&2&m--&8( &2&lCEssentials &8)&2&m--&a&m--&7&m--&8&m--"
+      - " &8▪ &7Welcome &f[player]&7!"
+      - " &8▪ &7Online &f[online]&8/&f[max]"
+      - "          &8&m--&7&m--&a&m--&2&m--&8( &2&lCEssentials &8)&2&m--&a&m--&7&m--&8&m--"
+      - ""
+  messages:
+    join: "&8[&a+&8] &7[player]"
+    first-join: "&8[&a+&8] &f[player] &7is new here!"
+    quit: "&8[&c-&8] &7[player]"
+  advancements: true
+
+jail:
+  block-commands: true
+  block-chat: true

@@ -1,0 +1,59 @@
+# CEssentials | ids for /ban and /mute
+# set moderation.ids: true in config.yml, then this applies:
+#   /ban <name> <info> <id>
+#   /mute <name> <info> <id>
+# /tempban and /tempmute are gone then, the time is in here
+#
+# time: permanent or 12d, 1y, 1m (month), 1h, 30min, 1s
+
+ban:
+  1:
+    reason: "Ban evasion"
+    time: "permanent"
+  2:
+    reason: "Hacking/Crashing"
+    time: "permanent"
+  3:
+    reason: "Insult"
+    time: "permanent"
+  4:
+    reason: "Multi account"
+    time: "permanent"
+  5:
+    reason: "Unsociable behaviour"
+    time: "permanent"
+  6:
+    reason: "Advertising"
+    time: "permanent"
+  7:
+    reason: "Alt account"
+    time: "permanent"
+  8:
+    reason: "Scamming"
+    time: "12d"
+  9:
+    reason: "Permission abuse"
+    time: "3d"
+  10:
+    reason: "Bug using"
+    time: "4d"
+  11:
+    reason: "Spawn trap"
+    time: "7d"
+
+mute:
+  1:
+    reason: "Spam"
+    time: "1d"
+  2:
+    reason: "Insult"
+    time: "3d"
+  3:
+    reason: "Advertising"
+    time: "7d"
+  4:
+    reason: "Provocation"
+    time: "1d"
+  5:
+    reason: "Language in chat"
+    time: "2h"

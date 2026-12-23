@@ -1,0 +1,313 @@
+name: CEssentials
+version: '${version}'
+main: de.consolecrafter.cessentials.CEssentials
+api-version: '1.20'
+description: |-
+  Made by MHF_Jukebox
+  Website https://modrinth.com/user/MHF_Jukebox
+  Plugin: CEssentials
+softdepend:
+  - PlaceholderAPI
+  - LuckPerms
+  - Vault
+
+commands:
+  cessentials:
+    description: Main command of CEssentials
+    usage: /cessentials reload
+    aliases:
+      - ce
+  gamemode:
+    description: Change the gamemode
+    usage: /gamemode <survival|creative|adventure|spectator> [player]
+    aliases:
+      - gm
+  gmc:
+    description: Creative mode
+    usage: /gmc [player]
+  gma:
+    description: Adventure mode
+    usage: /gma [player]
+  gms:
+    description: Survival mode
+    usage: /gms [player]
+  gmsp:
+    description: Spectator mode
+    usage: /gmsp [player]
+  tp:
+    description: Teleport to a player or to coordinates
+    usage: /tp <player|x y z>
+  tpo:
+    description: Teleport to a player
+    usage: /tpo <player>
+  tphere:
+    description: Bring a player to you
+    usage: /tphere <player>
+  i:
+    description: Give yourself an item
+    usage: /i <Item> [amount] [player]
+    aliases:
+      - item
+  day:
+    description: Set the time to day
+    usage: /day [world]
+  night:
+    description: Set the time to night
+    usage: /night [world]
+  sun:
+    description: Set the weather to clear
+    usage: /sun [world]
+  rain:
+    description: Turn rain on
+    usage: /rain [world]
+  thunder:
+    description: Turn thunder on
+    usage: /thunder [world]
+  warp:
+    description: Teleport to a warp
+    usage: /warp <name>
+  setwarp:
+    description: Create a warp
+    usage: /setwarp <name>
+  delwarp:
+    description: Delete a warp
+    usage: /delwarp <name>
+  hologram:
+    description: Manage holograms
+    usage: /hologram <create|delete|addline|setline|removeline|move|list|reload>
+    aliases:
+      - holo
+  heal:
+    description: Heal yourself or a player
+    usage: /heal [player]
+  feed:
+    description: Feed yourself or a player
+    usage: /feed [player]
+  fly:
+    description: Toggle flight
+    usage: /fly [player]
+  spawn:
+    description: Teleport to spawn
+    usage: /spawn
+  setspawn:
+    description: Set the spawn
+    usage: /setspawn
+  tpa:
+    description: Ask to teleport to a player
+    usage: /tpa <player>
+  tpahere:
+    description: Ask a player to come to you
+    usage: /tpahere <player>
+  tpaccept:
+    description: Accept a request
+    usage: /tpaccept
+  tpdeny:
+    description: Deny a request
+    usage: /tpdeny
+  chatclear:
+    description: Clear the chat
+    usage: /chatclear
+  sethome:
+    description: Set a home
+    usage: /sethome [name]
+  home:
+    description: Teleport to a home
+    usage: /home [name]
+  delhome:
+    description: Delete a home
+    usage: /delhome <name>
+  homes:
+    description: Show your homes
+    usage: /homes
+  back:
+    description: Back to the last position
+    usage: /back
+  tppos:
+    description: Teleport to coordinates
+    usage: /tppos <x> <y> <z> [player]
+  tptoggle:
+    description: Toggle teleport requests
+    usage: /tptoggle
+  tpall:
+    description: Teleport all players to you
+    usage: /tpall
+  god:
+    description: Toggle godmode
+    usage: /god
+  speed:
+    description: Change the speed
+    usage: /speed [walk|fly] <0-10> [player]
+  vanish:
+    description: Toggle vanish
+    usage: /vanish
+    aliases:
+      - v
+  afk:
+    description: Toggle AFK
+    usage: /afk
+  nick:
+    description: Change the nickname
+    usage: /nick <name|off> | /nick <player> <name>
+  repair:
+    description: Repair items
+    usage: /repair [all]
+  skull:
+    description: Get a player skull
+    usage: /skull [player]
+  rename:
+    description: Rename the item in your hand
+    usage: /rename <name>
+  clear:
+    description: Clear the inventory
+    usage: /clear [player]
+  kick:
+    description: Kick a player
+    usage: /kick <player> [reason]
+  ban:
+    description: Ban a player
+    usage: /ban <player> [reason]
+  tempban:
+    description: Ban a player for a time
+    usage: /tempban <player> <time> [reason]
+  unban:
+    description: Unban a player
+    usage: /unban <player>
+  banlist:
+    description: Show bans, mutes and jails
+    usage: /banlist
+  warn:
+    description: Warn a player
+    usage: /warn <player> <reason>
+  warnings:
+    description: Show the warnings of a player
+    usage: /warnings <player>
+  clearwarn:
+    description: Clear the warnings of a player
+    usage: /clearwarn <player>
+  freeze:
+    description: Freeze a player
+    usage: /freeze <player>
+  sudo:
+    description: Run a command or message as a player
+    usage: /sudo <player> <command|message>
+  msg:
+    description: Send a private message
+    usage: /msg <player> <message>
+    aliases:
+      - tell
+      - whisper
+      - w
+  reply:
+    description: Reply to the last message
+    usage: /reply <message>
+    aliases:
+      - r
+  socialspy:
+    description: Toggle socialspy
+    usage: /socialspy
+  broadcast:
+    description: Send a message to everyone
+    usage: /broadcast <message>
+  money:
+    description: Show the balance
+    usage: /money [player]
+    aliases:
+      - balance
+      - bal
+  pay:
+    description: Pay money to a player
+    usage: /pay <player> <amount>
+  eco:
+    description: Manage balances
+    usage: /eco <give|take|set> <player> <amount>
+  seen:
+    description: Info about a player
+    usage: /seen <player>
+  playtime:
+    description: Playtime of a player
+    usage: /playtime [player]
+    aliases:
+      - stats
+  sit:
+    description: Sit down
+    usage: /sit
+  lay:
+    description: Lie down
+    usage: /lay
+  craft:
+    description: Open a crafting table
+    usage: /craft
+  workbench:
+    description: Open a crafting table
+    usage: /workbench
+    aliases:
+      - wb
+  recipe:
+    description: Unlock a recipe
+    usage: /recipe <Item>
+  hat:
+    description: Put the item in your hand on your head
+    usage: /hat
+  enchant:
+    description: Enchant the item in your hand
+    usage: /enchant <enchantment> [level]
+  coords:
+    description: Show coordinates
+    usage: /coords [player]
+    aliases:
+      - position
+      - pos
+  ping:
+    description: Show the ping
+    usage: /ping [player]
+  ignore:
+    description: Ignore a player
+    usage: /ignore <player|list>
+  msgtoggle:
+    description: Toggle private messages
+    usage: /msgtoggle
+  baltop:
+    description: Richest players
+    usage: /baltop
+  mute:
+    description: Mute a player
+    usage: /mute <player> [reason] [time]
+  tempmute:
+    description: Mute a player for a time
+    usage: /tempmute <player> <time> [reason]
+  unmute:
+    description: Unmute a player
+    usage: /unmute <player>
+  history:
+    description: Punishments of a player
+    usage: /history <player>
+  jail:
+    description: Jail a player or set up a jail
+    usage: /jail <player> [jail] | /jail pos1|pos2|set|del|list
+  unjail:
+    description: Release a player from jail
+    usage: /unjail <player>
+  deljail:
+    description: Delete a jail
+    usage: /deljail <name>
+  sb:
+    description: Toggle the scoreboard
+    usage: /sb
+  report:
+    description: Report a player
+    usage: /report <player> <reason>
+  reports:
+    description: Show or close reports
+    usage: /reports [list|all|close|tp] [id]
+  sign:
+    description: Sign the item in your hand
+    usage: /sign [text]
+  maintenance:
+    description: Toggle maintenance
+    usage: /maintenance <on|off>
+  tps:
+    description: Show server performance
+    usage: /tps
+  lagg:
+    description: LagManager and cleanup
+    usage: /lagg [clear|killmobs]
